@@ -1,0 +1,3 @@
+# Agent System Prompt
+
+Please complete the implementation for content-manager in a beautiful way!
